@@ -2,7 +2,20 @@ Here are some solutions to common problems.
 
 Below, you should replace all calls to `newGraphemeMatcher(s)` with an instantiation of a `GraphemeMatcher` of your choice, probably just `new GraphemeMatcher(s)`.
 
-## Replace emoji with their names
+## Count emoji in string
+
+    /**
+     * @param input The string to count
+     * @return The number of emoji in the given string
+     */
+    public long countEmoji(String input) {
+      return newGraphemeMatcher(input).results().count();
+    }
+
+    // countEmoji("alpha bravo charlie")      → 0L
+    // countEmoji("alpha 🙂 bravo 🙂 charlie") → 2L
+
+## Replace emoji with their names in string
 
     /**
      * @param input The string to transform
