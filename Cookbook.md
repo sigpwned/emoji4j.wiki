@@ -8,7 +8,7 @@ Below, you should replace all calls to `newGraphemeMatcher(s)` with an instantia
      * @param input The string to count
      * @return The number of emoji in the given string
      */
-    public long countEmoji(String input) {
+    public static long countEmoji(String input) {
       return newGraphemeMatcher(input).results().count();
     }
 
