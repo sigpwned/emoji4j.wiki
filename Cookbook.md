@@ -46,8 +46,8 @@ Below, you should replace all calls to `newGraphemeMatcher(s)` with an instantia
         public void accept(GraphemeMatchResult m) {
           if (m.start() != lastEnd)
             onto = false;
-          result.set(onto && m.end() == input.length());
           lastEnd = m.end();
+          result.set(onto && lastEnd == input.length());
         }
       });
       return result.get();
